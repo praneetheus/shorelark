@@ -1,0 +1,24 @@
+# Core Rust ignores (MUST include)
+target/
+build/
+*.cargo/  # Only ignore cargo-specific files (not the entire .cargo dir)
+*.gitignore  # Prevents recursive ignores
+
+# Common Rust build artifacts
+Cargo.lock
+doc/
+examples/
+tests/
+
+# IDE-specific (VS Code, IntelliJ, etc.)
+.vscode/
+*.swp
+*.swo
+*.scc
+*.idea/
+*.iml
+
+# Platform-specific
+*.pbxproj  # macOS
+*.solutions  # Windows
+.DS_Store  # macOS
